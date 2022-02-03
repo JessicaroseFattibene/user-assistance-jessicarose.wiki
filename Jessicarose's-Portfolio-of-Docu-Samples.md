@@ -6,3 +6,4 @@ Here is my documentation.
 --- | --- | --- |
 | col1 text | col2 text | col3 text|
 
+![This is a bunch of roses.](https://github.com/JessicaroseFattibene/user-assistance-jessicarose/blob/main/roses.jpg)
